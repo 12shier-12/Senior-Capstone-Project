@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Triply — Offline-First Trip &amp; Packing Planner</title>
+    <style>
+        *{box-sizing:border-box;margin:0;padding:0;font-family:system-ui, sans-serif;}
+        body{max-width:900px;margin:2rem auto;padding:0 20px;line-height:1.7;color:#222;background:#f7f9fc;}
+        h1{text-align:center;color:#1f4e79;margin-bottom:1rem;font-size:28px;}
+        .subtitle{text-align:center;color:#555;margin-bottom:2rem;}
+        section{background:#fff;padding:24px;border-radius:12px;margin-bottom:20px;box-shadow:0 2px 8px #00000012;}
+        h2{color:#1f4e79;margin-bottom:14px;font-size:20px;border-left:4px solid #348eda;padding-left:10px;}
+        p{margin-bottom:10px;}
+        pre{background:#1e1e1e;color:#d4d4d4;padding:16px;border-radius:8px;overflow-x:auto;font-size:14px;white-space:pre-wrap;}
+        code{font-family:Consolas, monospace;}
+        p code,li code{background:#edf4fa;padding:1px 5px;border-radius:4px;font-size:14px;color:#1f4e79;}
+        ul{margin:8px 0 8px 22px;}
+        li{margin-bottom:6px;}
+    </style>
+</head>
+<body>
+    <h1>Triply — Offline-First Trip &amp; Packing Planner</h1>
+    <div class="subtitle">Capstone Course Project | A simple offline-first travel planner</div>
+
+    <section>
+        <h2>1. Project Introduction</h2>
+        <p>Triply is a pure front-end travel planner. It helps you organize day-by-day trips and automatically generates a packing list based on trip length, group size, activities and expected temperature. There is no backend or login — all data is stored in the browser's IndexedDB. The final version is an installable PWA and works offline after the first load.</p>
+    </section>
+
+    <section>
+        <h2>2. Repository Structure</h2>
+        <p>The repository contains four weekly snapshots, each a complete runnable project: <code>week1/</code> (basics and trips), <code>week2/</code> (daily itinerary), <code>week3/</code> (packing rules) and <code>week4/</code> (final build with PWA and export). The final deliverable is <code>week4/</code>.</p>
+    </section>
+
+    <section>
+        <h2>3. Getting Started</h2>
+        <p>With Node.js &gt;= 20:</p>
+<pre>cd week4
+pnpm install
+pnpm dev        # http://localhost:5173
+pnpm test       # 100 tests
+pnpm build</pre>
+        <p>On Windows, you can also double-click the batch launcher in the repository root to open the prebuilt app at <code>http://localhost:8080/</code> without Node.js.</p>
+    </section>
+
+    <section>
+        <h2>4. Main Features</h2>
+        <ul>
+            <li>Trip management: create, edit, budget and status labels.</li>
+            <li>Daily itineraries: one column per day, reorder or move activities, with time-conflict detection.</li>
+            <li>Rule-based packing list: quantities such as <code>min(days, 7)</code>, user edits saved as overrides.</li>
+            <li>Offline PWA, CSV export, JSON backup and printing.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>5. Tech Stack &amp; Verification</h2>
+        <p>Built with TypeScript, React 18, Vite, Tailwind CSS, Zustand, Dexie (IndexedDB), React Router, Vitest and vite-plugin-pwa. Type checks and builds pass in all four folders; the weekly test suites have 36, 46, 93 and 100 passing tests. License: MIT.</p>
+    </section>
+
+    <section>
+        <h2>6. AI Tool Used</h2>
+        <p>This document was prepared with the help of DeepSeek Harness.</p>
+    </section>
+
+</body>
+</html>
